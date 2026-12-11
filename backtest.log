@@ -1,0 +1,20 @@
+== bot: ./main.py ==
+steps: 288  deterministic (2 runs identical): True
+filled trades: 12  (needs >= 1 for a prize)
+final BTC: 1.018879034
+peak equity BTC: 1.019940417
+worst drawdown: 1.9512%  (19512 ppm)
+SCORE (final x (1-drawdown)): 0.998998420 BTC  (998998420382 pBTC)
+rejected orders: 0
+  fill step  50 buy RAY qty=8941538436978723 open=22300413
+  fill step  88 sell RAY qty=8941538436978723 open=22197281
+  fill step 121 buy RAY qty=17558926235571831 open=22664000
+  fill step 143 sell RAY qty=17558926235571831 open=22548133
+  fill step 157 buy RAY qty=8649414895789934 open=22902874
+  fill step 163 sell RAY qty=8649414895789934 open=22648756
+  fill step 176 buy SOL qty=162472347224322 open=1215112251
+  fill step 185 sell SOL qty=162472347224322 open=1206662168
+  fill step 212 buy RAY qty=8755466697482980 open=22490252
+  fill step 217 sell RAY qty=8755466697482980 open=22211495
+  fill step 230 buy ETH qty=13933700919203 open=28160717337
+  fill step 277 sell ETH qty=13933700919203 open=30847723016
